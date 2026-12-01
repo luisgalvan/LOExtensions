@@ -1,19 +1,18 @@
-# Extensions for LibreOffice
+# Tokyo Night Extensions for LibreOffice
 
-This is my repository of LibreOffice extensions.
+LibreOffice UI color themes, MIT-licensed icon packs, and typography extensions by **People Sweet**.
 
-## Themes
+## Color Themes
 
-[Office 2003 Blue](Office2003Blue), [download here](Office2003Blue/Office2003Blue.oxt)
+- [Tokyo Night](TokyoNight), [download here](TokyoNight/TokyoNight.oxt)
+- [Tokyo Night Storm](TokyoNightStorm), [download here](TokyoNightStorm/TokyoNightStorm.oxt)
+- [Tokyo Night Light](TokyoNightLight), [download here](TokyoNightLight/TokyoNightLight.oxt)
 
-[Office 2003 Dark Blue](Office2003DarkBlue), [download here](Office2003DarkBlue/Office2003DarkBlue.oxt)
+## Icon Themes (Tabler Icons MIT)
 
-[Light Gray](LightGray), [download here](LightGray/LightGray.oxt)
+- [Tokyo Night Icons](TokyoNightIcons), [download here](TokyoNightIcons/TokyoNightIcons.oxt)
+- [Tokyo Night Light Icons](TokyoNightLightIcons), [download here](TokyoNightLightIcons/TokyoNightLightIcons.oxt)
 
-[Dark Gray](DarkGray), [download here](DarkGray/DarkGray.oxt)
+## Fonts
 
-[Light Teal](LightTeal), [download here](LightTeal/LightTeal.oxt)
-
-## Spelling Dictionaries
-
-[Moldavian Spelling Dictionary](MoldavianDict), [download here](MoldavianDict/MoldavianDict.oxt)
+- [Tokyo Night Fonts (Inter + Source Serif 4)](TokyoNightFonts), [download here](TokyoNightFonts/TokyoNightFonts.oxt)

@@ -1,0 +1,12 @@
+# Local agent skills & scratch
+.agents/
+
+# Temporary icon reference archives
+images_colibre*.zip
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
